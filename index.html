@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdelaziz Mohamed | Front-End Developer</title>
+<meta name="description" content="Portfolio of Abdelaziz Mohamed, a Front-End Developer from Egypt building modern, responsive and user-focused web experiences.">
+<meta name="theme-color" content="#050b18">
+<link rel="icon" href="data:image/svg+xml,svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230a1226'/><text x='50' y='67' font-size='52' text-anchor='middle' fill='%232f7bff' font-family='monospace' font-weight='700'>AM</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header" id="header">
+  <nav class="nav container" aria-label="Main navigation">
+    <a href="#home" class="logo" aria-label="Abdelaziz Mohamed, home"><span>&lt;</span>AM<span>/&gt;</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu"><i></i><i></i><i></i></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="status"><span class="dot"></span>Open to learning and collaboration</p>
+      <h1>Abdelaziz Mohamed<span class="role">Front-End Developer</span></h1>
+      <p class="headline">Building Modern, Responsive and User-Focused Web Experiences.</p>
+      <p class="lead">I’m a Grade 10 STEM student from Egypt who turns clean HTML and CSS into structured, polished interfaces that feel good on every screen. I’m now taking my skills further with JavaScript and modern front-end techniques.</p>
+      <div class="actions">
+        <a href="#projects" class="btn btn-primary">Explore My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+
+    <figure class="editor" aria-label="Code snippet describing Abdelaziz">
+      <div class="editor-bar"><i></i><i></i><i></i><span>abdelaziz.js</span></div>
+<pre><code><span class="k">const</span> <span class="v">developer</span> = {
+  <span class="p">name</span>: <span class="s">"Abdelaziz Mohamed"</span>,
+  <span class="p">role</span>: <span class="s">"Front-End Developer"</span>,
+  <span class="p">based</span>: <span class="s">"Egypt"</span>,
+  <span class="p">stack</span>: [<span class="s">"HTML5"</span>, <span class="s">"CSS3"</span>],
+  <span class="p">learning</span>: [<span class="s">"JavaScript"</span>],
+  <span class="p">focus</span>: <span class="s">"clean, responsive UI"</span>,
+  <span class="f">build</span>() {
+    <span class="k">return</span> <span class="s">"something great"</span>;<span class="caret"></span>
+  }
+};</code></pre>
+      <div class="devices" aria-hidden="true"><b class="d1"></b><b class="d2"></b><b class="d3"></b><span>Responsive by default</span></div>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container split">
+    <div>
+      <h2>About me</h2>
+      <p class="sub">Curious, analytical and detail-driven.</p>
+    </div>
+    <div class="prose">
+      <p>I’m an intermediate front-end developer with a strong interest in how interfaces look, feel and behave. I enjoy turning a design idea into a structured, responsive page that works smoothly across desktops, tablets and phones.</p>
+      <p>My STEM background shapes how I work: I break problems into small parts, test my assumptions and keep my code organised. I care about spacing, typography and the small details that make a website feel considered.</p>
+      <p>I’m committed to continuous improvement. Right now I’m deepening my CSS and learning JavaScript, with the goal of becoming an advanced front-end developer who builds high-quality digital experiences.</p>
+      <ul class="tags"><li>Web Development</li><li>UI/UX Design</li><li>Technology</li><li>Problem Solving</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="skills">
+  <div class="container">
+    <h2>Technical skills</h2>
+    <p class="sub">What I use today, and what I’m building toward.</p>
+    <div class="skill-grid">
+      <article class="panel">
+        <h3>Core technologies</h3>
+        <ul class="skills">
+          <li><span class="ico">&lt;/&gt;</span><div><strong>HTML5</strong><p>Semantic, accessible page structure.</p></div></li>
+          <li><span class="ico">{ }</span><div><strong>CSS3</strong><p>Flexbox, Grid and clean, reusable styling.</p></div></li>
+          <li><span class="ico">▭</span><div><strong>Responsive Web Design</strong><p>Layouts that adapt from phone to desktop.</p></div></li>
+        </ul>
+      </article>
+      <article class="panel dev">
+        <h3>Currently developing</h3>
+        <ul class="skills">
+          <li><span class="ico">JS</span><div><strong>JavaScript</strong><p>Adding interactivity and logic.</p></div></li>
+          <li><span class="ico">✦</span><div><strong>Advanced CSS</strong><p>Animations, custom properties, modern layout.</p></div></li>
+          <li><span class="ico">⚙</span><div><strong>Modern Front-End Techniques</strong><p>Tooling, performance and best practices.</p></div></li>
+        </ul>
+        <p class="note"><span class="pulse"></span>In progress, learning every week</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="container">
+    <h2>Featured projects</h2>
+    <p class="sub">Replace the placeholder links with your real demos and repositories.</p>
+    <div class="project-grid">
+      <article class="card">
+        <div class="thumb t1" aria-hidden="true"><span>Portfolio</span></div>
+        <h3>Personal Portfolio Website</h3>
+        <p>A responsive dark-theme portfolio presenting my skills, projects and background in a clean, structured layout.</p>
+        <ul class="stack"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+        <div class="card-actions"><a href="#" class="btn btn-sm btn-primary" data-placeholder="Live demo">Live Demo</a><a href="#" class="btn btn-sm btn-ghost" data-placeholder="Source code">Source Code</a></div>
+      </article>
+      <article class="card">
+        <div class="thumb t2" aria-hidden="true"><span>Restaurant</span></div>
+        <h3>Restaurant Website</h3>
+        <p>A multi-section restaurant site with a menu, gallery and contact area, designed to work on every screen size.</p>
+        <ul class="stack"><li>HTML5</li><li>CSS3</li><li>Responsive Design</li></ul>
+        <div class="card-actions"><a href="https://abdelazeez-mohamed.github.io/bella-vista-restaurant/"
+   class="btn btn-sm btn-primary"
+   target="_blank"
+   rel="noopener noreferrer">
+   Live Demo
+</a>
+<a href="https://github.com/abdelazeez-mohamed/bella-vista-restaurant"
+   class="btn btn-sm btn-ghost"
+   target="_blank"
+   rel="noopener noreferrer">
+   Source Code
+</a>
+</div>
+      </article>
+      <article class="card">
+        <div class="thumb t3" aria-hidden="true"><span>Coffee</span></div>
+        <h3>Coffee Shop Website</h3>
+        <p>A warm, welcoming coffee shop landing page focused on clear layout, typography and mobile-first design.</p>
+        <ul class="stack"><li>HTML5</li><li>CSS3</li><li>Responsive Design</li></ul>
+        <div class="card-actions"><a href=" https://abdelazeez-mohamed.github.io/Coffee-Shop-Website/"
+   class="btn btn-sm btn-primary"
+   target="_blank"
+   rel="noopener noreferrer">
+   Live Demo
+</a>
+<a href="https://github.com/abdelazeez-mohamed/Coffee-Shop-Website"
+   class="btn btn-sm btn-ghost"
+   target="_blank"
+   rel="noopener noreferrer">
+   Source Code
+</a>
+</div>
+      </article>
+      <article class="card upcoming">
+        <div class="thumb t4" aria-hidden="true"><span>+</span></div>
+        <h3>Future Web Development Projects</h3>
+        <p>Placeholder for upcoming work, including interactive JavaScript projects as I continue to grow.</p>
+        <ul class="stack"><li>JavaScript</li><li>Advanced CSS</li></ul>
+        <div class="card-actions"><span class="btn btn-sm btn-ghost disabled" aria-disabled="true">Coming Soon</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="education">
+  <div class="container split">
+    <div>
+      <h2>Education</h2>
+      <p class="sub">Where my analytical mindset comes from.</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <span class="mark"></span>
+        <h3>STEM Education</h3>
+        <p class="meta">Grade 10 Student · Egypt</p>
+        <p>Studying science, technology, engineering and mathematics, which builds the logical thinking and problem-solving habits I bring to every project.</p>
+      </li>
+      <li class="next">
+        <span class="mark"></span>
+        <h3>Self-directed learning</h3>
+        <p class="meta">Ongoing</p>
+        <p>Expanding into JavaScript and modern front-end development through hands-on projects.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container contact">
+    <h2>Let’s build something good</h2>
+    <p class="sub">I’m always happy to talk about web development, design or opportunities to learn. Send me a message and I’ll get back to you.</p>
+<ul class="contact-list">
+
+  <li>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=zezom06679@gmail.com"
+       target="_blank"
+       rel="noopener noreferrer">
+      <strong>Email</strong>
+      <span>zezom06679@gmail.com</span>
+    </a>
+  </li>
+
+  <li>
+    <a href="#" data-placeholder="GitHub link">
+      <strong>GitHub</strong>
+      <span>github.com/your-username</span>
+    </a>
+  </li>
+
+  <li>
+    <a href="https://www.linkedin.com/in/abdulaziz-mohammed-b782b9351/"
+       target="_blank"
+       rel="noopener noreferrer">
+      <strong>LinkedIn</strong>
+      <span>linkedin.com/in/abdulaziz-mohammed-b782b9351</span>
+    </a>
+  </li>
+
+</ul>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><div class="container"><p>© <span id="year">2026</span> Abdelaziz Mohamed. Designed and built by hand.</p><a href="#home">Back to top</a></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="main.js" defer></script>
+</body>
+</html>
